@@ -1,0 +1,42 @@
+name: CI
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Base jetable, détruite à la fin de l'exécution.
+      ORACLE_SYSTEM_MDP: Ci${{ github.run_id }}x
+    services:
+      oracle:
+        image: gvenzl/oracle-xe:21-slim-faststart
+        env:
+          ORACLE_PASSWORD: Ci${{ github.run_id }}x
+        ports:
+          - 1521:1521
+        options: >-
+          --health-cmd healthcheck.sh
+          --health-interval 10s
+          --health-timeout 5s
+          --health-retries 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: pip install -r api/requirements-dev.txt
+      - run: python -m tadqiq.installer --test && python -m pytest
+        working-directory: api
+      - run: python -m tadqiq.installer && python -m tadqiq.demo
+        working-directory: api
+      - run: npm ci && npm run types && npm run build
+        working-directory: web
+      - run: npx playwright install --with-deps chromium && npm run e2e
+        working-directory: web
