@@ -1,0 +1,184 @@
+/* Le papier de travail de l'auditeur : feuille réglée, marge de références, peu de couleur. */
+:root {
+  --feuille: #f3f7f4;
+  --surface: #ffffff;
+  --ligne: #cbd8d0;
+  --encre: #15211b;
+  --secondaire: #4c5c53;
+  --contour: #6f8177;
+  --vert: #1d5b43;
+  --vert-fond: #e3efe8;
+  --rouge: #b9301c;
+  --bleu: #2a4b96;
+  --marge: 5.5rem;
+  --texte: "Schibsted Grotesk", system-ui, sans-serif;
+  --mono: "Martian Mono", ui-monospace, monospace;
+  --duree: 150ms;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--feuille);
+  color: var(--encre);
+  font: 400 15px/1.5 var(--texte);
+  overflow-wrap: anywhere;
+}
+
+h1 { font-size: 1.45rem; line-height: 1.25; margin: 0.25rem 0 0.75rem; }
+h2 { font-size: 1rem; margin: 0 0 0.4rem; }
+section > h2 { margin-top: 1.5rem; }
+p { margin: 0 0 0.6rem; max-width: 75ch; }
+a { color: var(--vert); text-underline-offset: 2px; }
+code, .mono, .empreinte { font-family: var(--mono); font-size: 0.78rem; }
+.empreinte { color: var(--secondaire); display: block; word-break: break-all; }
+.secondaire { color: var(--secondaire); }
+/* Chiffres tabulaires sur les colonnes de chiffres seulement : la police élargit aussi la ponctuation. */
+.nombre, .chiffres { font-variant-numeric: tabular-nums; }
+.titre-ligne { font-weight: 600; }
+.risque-eleve { color: var(--rouge); font-weight: 700; }
+.hors-ecran { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+:focus-visible { outline: 3px solid var(--vert); outline-offset: 2px; }
+
+.evitement { position: absolute; left: -999px; }
+.evitement:focus { left: 0.5rem; top: 0.5rem; background: var(--surface); padding: 0.5rem; z-index: 2; }
+
+.entete {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 0.6rem 1.25rem;
+  background: var(--surface);
+  border-bottom: 1px solid var(--ligne);
+}
+.entete nav { display: flex; gap: 1rem; }
+.entete .qui { margin-left: auto; color: var(--secondaire); }
+nav a[aria-current="page"] { font-weight: 700; color: var(--encre); text-decoration-thickness: 3px; text-decoration-color: var(--vert); }
+
+.feuille {
+  max-width: 68rem;
+  margin: 1.25rem auto 3rem;
+  padding: 1.25rem 1.5rem 2rem;
+  background: var(--surface);
+  border: 1px solid var(--ligne);
+}
+
+.onglets { display: flex; flex-wrap: wrap; gap: 0 1.25rem; border-bottom: 1px solid var(--ligne); margin: 1rem 0; padding-bottom: 0.4rem; }
+.titre-page { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; }
+.perimetre { max-width: 80ch; }
+
+/* La marge : colonne étroite, réglée d'un double filet. */
+.rang {
+  display: grid;
+  grid-template-columns: var(--marge) minmax(0, 1fr);
+  border-top: 1px solid var(--ligne);
+  transition: background-color var(--duree);
+}
+.marge { padding: 0.75rem 0.5rem; border-right: 3px double var(--ligne); display: flex; flex-direction: column; align-items: flex-start; gap: 0.35rem; }
+.contenu { padding: 0.75rem 0 0.75rem 1rem; min-width: 0; }
+.contenu > :last-child { margin-bottom: 0; }
+.rang.lie { background: var(--vert-fond); }
+.rang.actif { background: var(--vert-fond); box-shadow: inset 4px 0 0 var(--vert); }
+
+.ref, .ref-fixe {
+  font: 600 0.75rem/1.2 var(--mono);
+  color: var(--encre);
+  white-space: nowrap;
+}
+.ref {
+  background: none;
+  border: 1px solid transparent;
+  border-bottom-color: var(--contour);
+  border-radius: 0;
+  padding: 0.2rem 0.25rem;
+  min-height: 0;
+  cursor: pointer;
+  transition: background-color var(--duree), border-color var(--duree);
+}
+.ref-constat { color: var(--rouge); }
+.ref.lie { background: var(--vert-fond); border-color: var(--vert); }
+.ref.actif, .ref[aria-pressed="true"] { background: var(--vert); border-color: var(--vert); color: var(--surface); }
+.references { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.6rem; }
+
+.chaine { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin: 0.75rem 0 1rem; padding: 0.5rem 0; border-block: 1px solid var(--ligne); }
+.etat-constat { display: flex; flex-wrap: wrap; gap: 0.25rem 1.25rem; }
+.decision:not(:empty) { margin-bottom: 0.75rem; }
+
+.remarque { color: var(--bleu); border-left: 2px solid var(--bleu); padding-left: 0.75rem; }
+.relecture { color: var(--bleu); font-size: 0.8rem; font-weight: 600; }
+
+dl { margin: 0; }
+dt { font-weight: 600; }
+dd { margin: 0 0 0.6rem; max-width: 75ch; white-space: pre-line; }
+
+.tableau { width: 100%; border-collapse: collapse; text-align: left; margin: 0.5rem 0; }
+.tableau caption { text-align: left; font-weight: 600; padding-bottom: 0.25rem; }
+.tableau th { font-weight: 600; border-bottom: 2px solid var(--ligne); padding: 0.35rem 0.6rem; text-align: left; }
+.tableau td { border-bottom: 1px solid var(--ligne); padding: 0.4rem 0.6rem; vertical-align: top; }
+.tableau .nombre { text-align: right; }
+.tableau .col-marge { width: var(--marge); border-right: 3px double var(--ligne); padding-left: 0; }
+.tableau tbody tr { transition: background-color var(--duree); }
+.tableau tr.lie, .tableau tr.actif { background: var(--vert-fond); }
+
+.liste { list-style: none; padding: 0; margin: 0 0 1rem; }
+.liste li { display: flex; flex-wrap: wrap; gap: 0.25rem 1rem; padding: 0.45rem 0; border-bottom: 1px solid var(--ligne); }
+
+button, .bouton, input, select, textarea { font: inherit; color: inherit; border-radius: 2px; }
+button, .bouton {
+  display: inline-block;
+  min-height: 2.25rem;
+  padding: 0.35rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--contour);
+  cursor: pointer;
+  text-decoration: none;
+}
+.principal { background: var(--vert); border-color: var(--vert); color: var(--surface); font-weight: 600; }
+button:disabled { cursor: not-allowed; opacity: 0.55; }
+button.lien { border: 0; padding: 0; min-height: 0; background: none; color: var(--vert); text-decoration: underline; }
+
+.formulaire { display: flex; flex-direction: column; gap: 0.75rem; max-width: 46rem; margin: 0.5rem 0 1rem; }
+.formulaire label { display: flex; flex-direction: column; gap: 0.2rem; font-weight: 600; }
+input, select, textarea { width: 100%; border: 1px solid var(--contour); background: var(--surface); padding: 0.4rem 0.5rem; font-weight: 400; }
+textarea { resize: vertical; }
+[aria-invalid="true"] { border: 2px solid var(--encre); }
+fieldset { border: 1px solid var(--ligne); margin: 0; padding: 0.5rem 0.75rem 0.75rem; display: flex; flex-direction: column; gap: 0.5rem; min-width: 0; }
+legend { font-weight: 600; }
+.formulaire label.case { flex-direction: row; align-items: baseline; gap: 0.5rem; font-weight: 400; }
+.case input { width: auto; }
+.choix-preuves { max-height: 14rem; overflow-y: auto; display: flex; flex-direction: column; gap: 0.3rem; }
+.paire { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.75rem; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; margin-bottom: 0.5rem; }
+
+/* Les erreurs ne sont pas en rouge : le rouge est réservé aux constats et aux risques élevés. */
+.erreur { border: 2px solid var(--encre); border-left-width: 8px; padding: 0.5rem 0.75rem; margin: 0.25rem 0 0.75rem; max-width: 75ch; }
+.erreur ul { margin: 0.35rem 0 0; padding-left: 1.1rem; max-height: 14rem; overflow-y: auto; }
+.succes { border-left: 8px solid var(--vert); padding: 0.35rem 0.75rem; margin: 0.25rem 0 0.75rem; }
+.etat { padding: 1.5rem; }
+
+.connexion { max-width: 24rem; margin: 10vh auto; padding: 1.5rem; background: var(--surface); border: 1px solid var(--ligne); }
+.connexion [lang="ar"] { font-weight: 400; color: var(--secondaire); }
+
+@media (max-width: 640px) {
+  :root { --marge: 3.6rem; }
+  .feuille { margin: 0 auto; border-width: 0; padding: 0.9rem 0.75rem 2rem; }
+  .entete .qui { margin-left: 0; }
+  .paire { grid-template-columns: 1fr; }
+  .contenu { padding-left: 0.6rem; }
+  /* Sur téléphone, chaque ligne de tableau devient un bloc avec ses libellés. */
+  .tableau thead { display: none; }
+  .tableau, .tableau tbody, .tableau tr, .tableau td, .tableau caption { display: block; width: auto; }
+  .tableau tr { border-bottom: 1px solid var(--ligne); padding: 0.4rem 0; }
+  .tableau td { border: 0; padding: 0.1rem 0; text-align: left; }
+  .tableau .nombre { text-align: left; }
+  .tableau .col-marge { width: auto; border: 0; }
+  .tableau td[data-label]::before { content: attr(data-label) " : "; color: var(--secondaire); }
+  .tableau td.references { display: flex; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { transition: none !important; }
+}
