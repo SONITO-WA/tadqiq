@@ -1,0 +1,152 @@
+identifiant;nom;service;role;permission
+a.aitali;Ahmed Aït Ali;Achats;ACHATS_SAISIE;COMMANDE_CREER
+a.aitali;Ahmed Aït Ali;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+f.idbella;Fatima Idbella;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+f.idbella;Fatima Idbella;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+m.rahmani;Mohamed Rahmani;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+m.rahmani;Mohamed Rahmani;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+m.rahmani;Mohamed Rahmani;Achats;ACHATS_SAISIE;COMMANDE_CREER
+m.rahmani;Mohamed Rahmani;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+a.bouzidi;Aicha Bouzidi;Magasin;MAGASINIER;RECEPTION_SAISIR
+a.bouzidi;Aicha Bouzidi;Magasin;MAGASINIER;STOCK_AJUSTER
+a.bouzidi;Aicha Bouzidi;Magasin;MAGASINIER;STOCK_CONSULTER
+y.jabri;Youssef Jabri;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+y.jabri;Youssef Jabri;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+y.jabri;Youssef Jabri;Achats;TRESORERIE;PAIEMENT_VALIDER
+y.jabri;Youssef Jabri;Achats;TRESORERIE;BANQUE_CONSULTER
+k.sabir;Khadija Sabir;Comptabilité;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+k.sabir;Khadija Sabir;Comptabilité;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+o.chakir;Omar Chakir;Comptabilité;TRESORERIE;PAIEMENT_VALIDER
+o.chakir;Omar Chakir;Comptabilité;TRESORERIE;BANQUE_CONSULTER
+z.kabbaj;Zineb Kabbaj;Ventes;CAISSE;ENCAISSEMENT_SAISIR
+h.tazi;Hassan Tazi;Comptabilité;TRESORERIE;PAIEMENT_VALIDER
+h.tazi;Hassan Tazi;Comptabilité;TRESORERIE;BANQUE_CONSULTER
+h.tazi;Hassan Tazi;Comptabilité;CAISSE;ENCAISSEMENT_SAISIR
+m.daoudi;Meryem Daoudi;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+m.daoudi;Meryem Daoudi;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+r.lahcen;Rachid Lahcen;Ressources humaines;RESSOURCES_HUMAINES;EMPLOYE_CREER
+r.lahcen;Rachid Lahcen;Ressources humaines;RESSOURCES_HUMAINES;CONGE_SAISIR
+n.wakrim;Naima Wakrim;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+n.wakrim;Naima Wakrim;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+n.wakrim;Naima Wakrim;Achats;TRESORERIE;PAIEMENT_VALIDER
+n.wakrim;Naima Wakrim;Achats;TRESORERIE;BANQUE_CONSULTER
+b.elfassi;Brahim El Fassi;Achats;ACHATS_SAISIE;COMMANDE_CREER
+b.elfassi;Brahim El Fassi;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+l.mansouri;Latifa Mansouri;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+l.mansouri;Latifa Mansouri;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+s.ziani;Said Ziani;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+s.ziani;Said Ziani;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+h.gouzal;Hanane Gouzal;Ventes;COMMERCIAL;CLIENT_CREER
+h.gouzal;Hanane Gouzal;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+h.gouzal;Hanane Gouzal;Ventes;CAISSE;ENCAISSEMENT_SAISIR
+a.naciri;Abdellah Naciri;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+a.naciri;Abdellah Naciri;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+s.amzil;Samira Amzil;Comptabilité;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+s.amzil;Samira Amzil;Comptabilité;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+m.hamdaoui;Mustapha Hamdaoui;Comptabilité;TRESORERIE;PAIEMENT_VALIDER
+m.hamdaoui;Mustapha Hamdaoui;Comptabilité;TRESORERIE;BANQUE_CONSULTER
+i.oubella;Imane Oubella;Achats;ACHATS_SAISIE;COMMANDE_CREER
+i.oubella;Imane Oubella;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+i.oubella;Imane Oubella;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+i.oubella;Imane Oubella;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+a.bouzidi2;Ahmed Bouzidi;Ventes;COMMERCIAL;CLIENT_CREER
+a.bouzidi2;Ahmed Bouzidi;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+f.jabri;Fatima Jabri;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+f.jabri;Fatima Jabri;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+m.sabir;Mohamed Sabir;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+m.sabir;Mohamed Sabir;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+m.sabir;Mohamed Sabir;Achats;MAGASINIER;RECEPTION_SAISIR
+m.sabir;Mohamed Sabir;Achats;MAGASINIER;STOCK_AJUSTER
+m.sabir;Mohamed Sabir;Achats;MAGASINIER;STOCK_CONSULTER
+a.chakir;Aicha Chakir;Direction;DIRECTION_PAIE;PAIE_VALIDER
+a.chakir;Aicha Chakir;Direction;DIRECTION_PAIE;ECRITURE_CONSULTER
+y.kabbaj;Youssef Kabbaj;Achats;ACHATS_SAISIE;COMMANDE_CREER
+y.kabbaj;Youssef Kabbaj;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+k.tazi;Khadija Tazi;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+k.tazi;Khadija Tazi;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+o.daoudi;Omar Daoudi;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+o.daoudi;Omar Daoudi;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+z.lahcen;Zineb Lahcen;Achats;ACHATS_SAISIE;COMMANDE_CREER
+z.lahcen;Zineb Lahcen;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+z.lahcen;Zineb Lahcen;Achats;MAGASINIER;RECEPTION_SAISIR
+z.lahcen;Zineb Lahcen;Achats;MAGASINIER;STOCK_AJUSTER
+z.lahcen;Zineb Lahcen;Achats;MAGASINIER;STOCK_CONSULTER
+h.wakrim;Hassan Wakrim;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+h.wakrim;Hassan Wakrim;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+m.elfassi;Meryem El Fassi;Comptabilité;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+m.elfassi;Meryem El Fassi;Comptabilité;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+r.mansouri;Rachid Mansouri;Ressources humaines;RESSOURCES_HUMAINES;EMPLOYE_CREER
+r.mansouri;Rachid Mansouri;Ressources humaines;RESSOURCES_HUMAINES;CONGE_SAISIR
+r.mansouri;Rachid Mansouri;Ressources humaines;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+r.mansouri;Rachid Mansouri;Ressources humaines;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+n.ziani;Naima Ziani;Ventes;CAISSE;ENCAISSEMENT_SAISIR
+b.gouzal;Brahim Gouzal;Ventes;COMMERCIAL;CLIENT_CREER
+b.gouzal;Brahim Gouzal;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+l.naciri;Latifa Naciri;Ventes;COMMERCIAL;CLIENT_CREER
+l.naciri;Latifa Naciri;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+l.naciri;Latifa Naciri;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+l.naciri;Latifa Naciri;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+s.amzil2;Said Amzil;Ressources humaines;RESSOURCES_HUMAINES;EMPLOYE_CREER
+s.amzil2;Said Amzil;Ressources humaines;RESSOURCES_HUMAINES;CONGE_SAISIR
+h.hamdaoui;Hanane Hamdaoui;Direction;DIRECTION_PAIE;PAIE_VALIDER
+h.hamdaoui;Hanane Hamdaoui;Direction;DIRECTION_PAIE;ECRITURE_CONSULTER
+a.oubella;Abdellah Oubella;Achats;ACHATS_SAISIE;COMMANDE_CREER
+a.oubella;Abdellah Oubella;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+s.aitali;Samira Aït Ali;Achats;ACHATS_APPROBATION;COMMANDE_APPROUVER
+s.aitali;Samira Aït Ali;Achats;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+m.idbella;Mustapha Idbella;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+m.idbella;Mustapha Idbella;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+m.idbella;Mustapha Idbella;Magasin;ACHATS_SAISIE;COMMANDE_CREER
+m.idbella;Mustapha Idbella;Magasin;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+i.rahmani;Imane Rahmani;Magasin;MAGASINIER;RECEPTION_SAISIR
+i.rahmani;Imane Rahmani;Magasin;MAGASINIER;STOCK_AJUSTER
+i.rahmani;Imane Rahmani;Magasin;MAGASINIER;STOCK_CONSULTER
+a.chakir2;Ahmed Chakir;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+a.chakir2;Ahmed Chakir;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+f.kabbaj;Fatima Kabbaj;Comptabilité;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+f.kabbaj;Fatima Kabbaj;Comptabilité;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+m.tazi;Mohamed Tazi;Comptabilité;TRESORERIE;PAIEMENT_VALIDER
+m.tazi;Mohamed Tazi;Comptabilité;TRESORERIE;BANQUE_CONSULTER
+a.daoudi;Aicha Daoudi;Ventes;CAISSE;ENCAISSEMENT_SAISIR
+y.lahcen;Youssef Lahcen;Ventes;COMMERCIAL;CLIENT_CREER
+y.lahcen;Youssef Lahcen;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+k.wakrim;Khadija Wakrim;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+k.wakrim;Khadija Wakrim;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+o.elfassi;Omar El Fassi;Magasin;MAGASINIER;RECEPTION_SAISIR
+o.elfassi;Omar El Fassi;Magasin;MAGASINIER;STOCK_AJUSTER
+o.elfassi;Omar El Fassi;Magasin;MAGASINIER;STOCK_CONSULTER
+o.elfassi;Omar El Fassi;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+o.elfassi;Omar El Fassi;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+z.mansouri;Zineb Mansouri;Direction;DIRECTION_PAIE;PAIE_VALIDER
+z.mansouri;Zineb Mansouri;Direction;DIRECTION_PAIE;ECRITURE_CONSULTER
+h.ziani;Hassan Ziani;Achats;ACHATS_SAISIE;COMMANDE_CREER
+h.ziani;Hassan Ziani;Achats;ACHATS_SAISIE;FOURNISSEUR_CONSULTER
+m.gouzal;Meryem Gouzal;Direction;DIRECTION_PAIE;PAIE_VALIDER
+m.gouzal;Meryem Gouzal;Direction;DIRECTION_PAIE;ECRITURE_CONSULTER
+m.gouzal;Meryem Gouzal;Direction;TRESORERIE;PAIEMENT_VALIDER
+m.gouzal;Meryem Gouzal;Direction;TRESORERIE;BANQUE_CONSULTER
+r.naciri;Rachid Naciri;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CREER
+r.naciri;Rachid Naciri;Achats;REFERENTIEL_FOURNISSEURS;FOURNISSEUR_CONSULTER
+n.amzil;Naima Amzil;Magasin;MAGASINIER;RECEPTION_SAISIR
+n.amzil;Naima Amzil;Magasin;MAGASINIER;STOCK_AJUSTER
+n.amzil;Naima Amzil;Magasin;MAGASINIER;STOCK_CONSULTER
+b.hamdaoui;Brahim Hamdaoui;Magasin;CHEF_MAGASIN;INVENTAIRE_VALIDER
+b.hamdaoui;Brahim Hamdaoui;Magasin;CHEF_MAGASIN;STOCK_CONSULTER
+l.oubella;Latifa Oubella;Comptabilité;COMPTABLE_FOURNISSEURS;FACTURE_SAISIR
+l.oubella;Latifa Oubella;Comptabilité;COMPTABLE_FOURNISSEURS;ECRITURE_SAISIR
+s.aitali2;Said Aït Ali;Comptabilité;TRESORERIE;PAIEMENT_VALIDER
+s.aitali2;Said Aït Ali;Comptabilité;TRESORERIE;BANQUE_CONSULTER
+h.idbella;Hanane Idbella;Ressources humaines;RESSOURCES_HUMAINES;EMPLOYE_CREER
+h.idbella;Hanane Idbella;Ressources humaines;RESSOURCES_HUMAINES;CONGE_SAISIR
+h.idbella;Hanane Idbella;Ressources humaines;DIRECTION_PAIE;PAIE_VALIDER
+h.idbella;Hanane Idbella;Ressources humaines;DIRECTION_PAIE;ECRITURE_CONSULTER
+a.rahmani;Abdellah Rahmani;Ventes;COMMERCIAL;CLIENT_CREER
+a.rahmani;Abdellah Rahmani;Ventes;COMMERCIAL;FACTURE_CLIENT_EMETTRE
+s.bouzidi;Samira Bouzidi;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+s.bouzidi;Samira Bouzidi;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+m.jabri;Mustapha Jabri;Ventes;RESPONSABLE_COMMERCIAL;AVOIR_ACCORDER
+m.jabri;Mustapha Jabri;Ventes;RESPONSABLE_COMMERCIAL;VENTES_CONSULTER
+m.jabri;Mustapha Jabri;Ventes;ACHATS_APPROBATION;COMMANDE_APPROUVER
+m.jabri;Mustapha Jabri;Ventes;ACHATS_APPROBATION;FOURNISSEUR_CONSULTER
+i.sabir;Imane Sabir;Direction;DIRECTION_PAIE;PAIE_VALIDER
+i.sabir;Imane Sabir;Direction;DIRECTION_PAIE;ECRITURE_CONSULTER
