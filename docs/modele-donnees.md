@@ -39,7 +39,11 @@ erDiagram
     varchar2 perimetre
     date date_debut
     date date_fin
-    varchar2 statut
+    number chef_id FK
+    number donnees_fictives
+    number dernier_numero_preuve
+    number dernier_numero_constat
+    number dernier_numero_recommandation
   }
   mission_membre {
     number mission_id PK
@@ -172,6 +176,7 @@ erDiagram
     number regle_id FK
     number constat_id FK
     varchar2 identifiant
+    varchar2 nom
     number ligne_a
     number ligne_b
   }
@@ -226,9 +231,10 @@ Elles restent vraies même si l'API a un défaut.
 | Pas de conflit en double | `UNIQUE (import_id, regle_id, identifiant)` |
 | Une seule demande de rapport active par mission | Index unique sur `CASE WHEN statut IN ('EN_ATTENTE','EN_COURS') THEN mission_id END` |
 | Une demande produit au plus un rapport | `UNIQUE (outbox_id)` |
+| Un constat validé ou rejeté ne change plus | Trigger `tr_constat_fige` |
 | Le journal est en ajout seul | Trigger qui refuse `UPDATE` et `DELETE`, et aucun droit d'écriture pour `TADQIQ_APP` |
 
-Le mécanisme de la première ligne est prévu, pas encore prouvé : un test le vérifiera en phase 2.
+Chacune de ces règles importantes a un test dans `api/tests/test_base.py` ou `test_worker.py`.
 
 ## PL/SQL
 
@@ -238,7 +244,9 @@ Le mécanisme de la première ligne est prévu, pas encore prouvé : un test le 
 | `pkg_sod` | `detecter(import_id)` : curseur sur les règles actives, propositions, conflits |
 | `v_constat` | Constat avec référence, score et niveau calculés par `pkg_risque` |
 | `v_a_traiter` | Ce que chaque utilisateur doit traiter |
+| `reference_de` | Forme les références `K-03`, `P-12`, `R-02` |
+| `pkg_journal` | Écrit une ligne du journal |
 | Triggers de journal | Sur `mission_controle`, `preuve`, `constat`, `recommandation` |
-| Exceptions nommées | Par exemple `e_import_introuvable`, `e_journal_en_ajout_seul` |
+| `pkg_erreurs` | Exceptions nommées, par exemple `e_import_introuvable` |
 
 Le score n'est pas stocké : la vue le calcule, il ne peut donc pas être périmé.

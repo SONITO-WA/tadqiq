@@ -28,6 +28,7 @@ sequenceDiagram
       S->>S: Calculer l'empreinte SHA-256
       S->>D: Enregistrer preuve, import et droits
       D->>DB: INSERT paramétrés
+      S->>D: Joindre la preuve à l'évaluation du contrôle
       S->>P: detecter(import)
       P->>DB: Lire les règles actives et les droits
       P->>DB: Créer les constats PROPOSE, liés à la preuve

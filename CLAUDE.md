@@ -38,6 +38,8 @@ Hors périmètre v1 : paiement, multi-entreprise, mobile, chatbot, IA générati
 
 ## Déroulement
 
-Phases 0 à 6, **s'arrêter après chacune** (la phase 1 attend une validation du design). Fin de phase : lancer les tests et montrer le vrai résultat ; résumé en 5 lignes max ; décisions dans `docs/decisions.md` (choix, raison, alternative rejetée) ; 3 questions de jury, attendre les réponses et les corriger.
+La version 1 est livrée (D-13). Pour toute évolution : lancer les tests et montrer le vrai résultat ; résumé en 5 lignes max ; décisions dans `docs/decisions.md` (choix, raison, alternative rejetée) ; tenir `docs/soutenance.md` à jour.
+
+Tests : `cd api && python -m pytest` ; `cd web && npm run types && npm run e2e`.
 
 Données de démonstration fictives (coopérative du Souss-Massa). Ne jamais inventer de loi, norme ou article ; une référence incertaine devient `[À VÉRIFIER]`.
