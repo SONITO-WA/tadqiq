@@ -4,7 +4,7 @@ Application web d'audit de SI, de la preuve jusqu'au rapport. Projet d'élève i
 
 **Règle du produit : aucun constat sans preuve.** Rapport : recommandation → constat → contrôle → preuve, en un clic. Rien n'est validé automatiquement.
 
-Si `docs/cours/` contient des PDF, les lire d'abord : le vocabulaire et les méthodes des professeurs gagnent. Signaler les différences.
+Lire `docs/decisions.md` avant de changer un choix. Si `docs/cours/` contient des PDF, les lire d'abord : le vocabulaire et les méthodes des professeurs gagnent. Signaler les différences.
 
 Hors périmètre v1 : paiement, multi-entreprise, mobile, chatbot, IA générative.
 
